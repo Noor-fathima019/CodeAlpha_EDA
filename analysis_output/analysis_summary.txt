@@ -1,0 +1,100 @@
+COUNTRY POPULATION DATA - EDA REPORT
+=======================================================
+
+1. DATASET OVERVIEW
+-----------------------------------
+Total Countries: 239
+Dataset Columns: Country, Population, World Share, Date
+
+2. DATA QUALITY ANALYSIS
+-----------------------------------
+Total Missing Values: 0
+Total Duplicate Records: 0
+
+3. POPULATION STATISTICS
+-----------------------------------
+Total Population: 8,076,403,320
+Average Population: 33,792,482.51
+Maximum Population: 1,429,404,000
+Minimum Population: 35
+Median Population: 5,557,096.00
+
+4. POPULATION PATTERNS
+-----------------------------------
+Countries Above Average: 46
+Countries Below Average: 193
+
+5. TOP 10 MOST POPULATED COUNTRIES
+-----------------------------------
+      Country  Population  World Share        Date
+        India  1429404000         17.2  1 Jul 2026
+        China  1404890000         17.0 31 Dec 2025
+United States   341784857          4.1  1 Jul 2025
+    Indonesia   290125073          3.5 30 Jun 2026
+     Pakistan   241499431          2.9  1 Mar 2023
+      Nigeria   223800000          2.7  1 Jul 2023
+       Brazil   214211951          2.6  1 Jul 2026
+   Bangladesh   169828911          2.0 14 Jun 2022
+       Russia   146028325          1.8  1 Jan 2025
+       Mexico   131231919          1.6 30 Jun 2026
+
+6. BOTTOM 10 LEAST POPULATED COUNTRIES
+-----------------------------------
+                                          Country  Population  World Share        Date
+                            Pitcairn Islands (UK)          35          0.0        2023
+              Cocos (Keeling) Islands (Australia)         593          0.0 30 Jun 2020
+                                     Vatican City         882          0.0 31 Dec 2024
+                                             Niue        1681          0.0 11 Nov 2022
+                     Christmas Island (Australia)        1692          0.0  1 Jan 2021
+                       Norfolk Island (Australia)        2188          0.0  1 Jan 2021
+                            Tokelau (New Zealand)        2608          0.0  1 Jan 2025
+                            Falkland Islands (UK)        3662          0.0 10 Oct 2021
+                                  Montserrat (UK)        4386          0.0 23 Sep 2023
+Saint Helena, Ascension and Tristan da Cunha (UK)        5651          0.0  1 Jul 2021
+
+7. MEANINGFUL ANALYSIS QUESTIONS
+-----------------------------------
+
+1. Which country has the highest population?
+Answer: India (1,429,404,000)
+
+2. Which country has the lowest population?
+Answer: Pitcairn Islands (UK) (35)
+
+3. How many countries are above the average?
+Answer: 46 countries
+
+4. How is population distributed?
+Answer: Population is highly concentrated in a small number of countries, while most countries have comparatively smaller populations.
+
+5. Which countries have the largest world population share?
+      Country  World Share
+        India         17.2
+        China         17.0
+United States          4.1
+    Indonesia          3.5
+     Pakistan          2.9
+
+6. Are population values evenly distributed?
+Answer: No. Population values vary greatly between countries and are not evenly distributed.
+
+8. HYPOTHESIS TESTING
+-----------------------------------
+Test: Shapiro-Wilk Normality Test
+
+Null Hypothesis (H0): Population data follows a normal distribution.
+Alternative Hypothesis (H1): Population data does not follow a normal distribution.
+
+Significance Level: 0.05
+Test Statistic: 0.214323
+P-value: 1.64341e-30
+
+Result: Reject the Null Hypothesis
+Conclusion: Country population data does not follow a normal distribution.
+
+9. CONCLUSION
+-----------------------------------
+The analysis explored country population data using Python.
+Statistical analysis identified population patterns, the most and least populated countries, and data quality issues.
+Hypothesis testing was performed using the Shapiro-Wilk test.
+Three visualizations were created to present the findings clearly.
